@@ -1,6 +1,6 @@
 # k-search-prefix
 
-K0704 · 前缀补全 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0704 · 前缀补全 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 词典前缀补全引擎，按字节精确匹配前缀并受 limit 约束返回候选数与最短命中词长，无命中返回空结果。
 
@@ -11,7 +11,7 @@ K0704 · 前缀补全 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import search_prefix;`：
 
 ```sh
-k add kense-labs/k-search-prefix --version "^0.1.0"
+k add kense-labs/k-search-prefix --version "^0.1.1"
 k lock
 k audit
 ```
