@@ -2,7 +2,7 @@
   "scope": "词典前缀补全引擎，按字节精确匹配前缀并受 limit 约束返回候选数与最短命中词长，无命中返回空结果。",
   "domain": "6 组前缀与 4 组返回上限 0..3 共 24 组前缀补全。",
   "mutant": [
-    "                if core::has_prefix(word, prefix) {",
-    "                if !core::has_prefix(word, prefix) {"
+    "                if search_prefix_core::has_prefix(word, prefix) {",
+    "                if !search_prefix_core::has_prefix(word, prefix) {"
   ]
 }

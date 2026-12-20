@@ -1,4 +1,4 @@
-namespace core;
+namespace search_prefix_core;
 
 import std;
 

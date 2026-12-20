@@ -1,7 +1,7 @@
 namespace search_prefix;
 
 import std;
-import .internal.core;
+import .internal.search_prefix_core;
 
 struct PrefixReply {
     ok:           bool = false,
@@ -26,7 +26,7 @@ fn suggest_prefix(lexicon: const u8[:], prefix: const u8[:], limit: i64) -> Pref
         if i == lexicon.len || lexicon[i] == 124 {
             if i > start && m < limit {
                 let word = lexicon[start..i];
-                if core::has_prefix(word, prefix) {
+                if search_prefix_core::has_prefix(word, prefix) {
                     m += 1;
                     if word.len < best_len { best_len = word.len; }
                 }
