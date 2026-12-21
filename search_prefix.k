@@ -10,12 +10,12 @@ struct PrefixReply {
     shortest_len: i64  = 0,
 }
 
-fn prefix_diagnostic(rc: i64) -> const u8[:] {
+inline fn prefix_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "empty prefix or non-positive limit";
 }
 
-fn suggest_prefix(lexicon: const u8[:], prefix: const u8[:], limit: i64) -> PrefixReply {
+inline fn suggest_prefix(lexicon: const u8[:], prefix: const u8[:], limit: i64) -> PrefixReply {
     if prefix.len == 0 || limit <= 0 {
         return PrefixReply { ok: false, rc: 1, matched: 0, shortest_len: 0 };
     }
